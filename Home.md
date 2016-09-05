@@ -13,9 +13,7 @@ To use the plugin, first you must create a map with this diagrams. Before callin
 
 After calling "DiagLeg", you only need to press the "Generate" button, and it will display a table with the colors on the first column and the classes on the second column. The software allows exporting this output to a webpage or an image. The default export directory is set to the TMP of your OS, but you can change it to anything you like!
 
-
-
-Please refer to [[QGIS_How-to#WMS_Mapping|this tutorial]] for an example of the usage of this plugin.
+![Sample legend exported by the plugin;](https://raw.githubusercontent.com/doublebyte1/diagleg_images/master/Pie_legend.png)
 
 # Implementation
 The QGis styles are read directly from the style file (.xml). Initially they were read from a physical file and in the last implementation, the plugin flushes a temporary file, reads from it, and deletes it on each request.
