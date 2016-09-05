@@ -37,13 +37,9 @@ The legend is written as an HTML based table, in both items; in the QTextDocumen
 
 # Screenshots
 
-![Screenshot of the main form of the "Pie chart legend" plugin (vs 1.0);](https://raw.githubusercontent.com/doublebyte1/diagleg_images/master/500px-Plugin_screenshot.png)
+![Screenshot of the main form of the "Pie chart legend" plugin (vs 1.0);](https://raw.githubusercontent.com/doublebyte1/diagleg_images/master/800px-Plugin_screenshot.png)
 
 ![Screenshot of the main form of the "Pie chart legend" plugin (vs 2.0);](https://raw.githubusercontent.com/doublebyte1/diagleg_images/master/800px-Diagleg_latest.png)
-
-[[File:Plugin screenshot.png|500px|thumb|center|Screenshot of the main form of the "Pie chart legend" plugin (vs 1.0);]]
-
-[[File:Diagleg latest.png|500px|thumb|center|Screenshot of the main form of the "Pie chart legend" plugin (vs 2.0);]]
 
 # More
 This project is separated in two repositories on github, since version 1.2 (compatible with QGIS 1.8) and version 2.0 (compatible with QGIS 2.0) are very different:
@@ -56,15 +52,10 @@ New version (active):
 
 http://plugins.qgis.org/plugins/DiagLeg2/
 
-You can grabb any of them using git clone.
+You can grab any of them using git clone.
 
 The two versions are also available through the QGIS public repository. Therefore, you can install it using the QGIS Python Plugin fetcher ("Plugins->Fetch Python Plugins"); as the plugin is marked as "experimental", do not forget to set in the "Allowed plugins" options to allow for experimental plugins.
 
-There is also a [http://hub.qgis.org/projects/diagleg trac page] here, in case you want to sign any issues.
+There is also a trac page [here](http://hub.qgis.org/projects/diagleg), in case you want to sign any issues.
 
 If you like it, please vote for it! :-) Thanks!!
-<!--
-You can clone this project with:
-
- git clone ladybug.no-ip.org:/git/DiagLeg.git
--->
