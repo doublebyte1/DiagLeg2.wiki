@@ -1,11 +1,8 @@
 # Motivation
 This is a first experience in Python, trying to implement something [that overcomes the flaw on Qgis, of not having legends for pie charts](http://gis.stackexchange.com/questions/15157/pie-charts-in-qgis-legends?rq=1).
 
-# Installation and Usage=
-This plugin was submitted to the official QGIS repositories, so you can grab it from there (read [[Pie_Chart_Legend#More|here]] for more information).
-<!--
-In order to use this plugin, just [[Pie_Chart_Legend#Download|download]] it, and unpack it in your personal plugin directory (generally $HOME/.qgis/python/plugins).
--->
+# Installation and Usage
+This plugin was submitted to the official QGIS repositories, so you can grab it from there ([read here for more information](https://github.com/doublebyte1/DiagLeg2/wiki#more)).
 
 After installing it, enable "DiagLeg" in the Plugin->Manage Plugins menu, and you should see a new plugin entry called "GISforEAF". Following this menu, you will enter the sub-menu that leads to "DiagLeg".
 After enabling, you can also load it directly using the F7 shortcut key!
@@ -14,9 +11,9 @@ In version 1.2, "DiagLeg" produces a legend for a layer with "Overlay" type diag
 
 To use the plugin, first you must create a map with this diagrams. Before calling the plugin, make sure the layer you want to work with is the active layer.
 
-After calling "DiagLeg", you only need to press the "Generate" button, and it will display a table with the colors on the first column and the classes on the second column. The software allows exporting this output to <del>an openOffice Formula document ("out.odf"),</del> a webpage or an image. <del>currently they both reside on the temp directory of the OS. To "refresh" the legend, just press the "Ok" button again</del>. The default export directory is set to the TMP of your OS, but you can change it to anything you like!
+After calling "DiagLeg", you only need to press the "Generate" button, and it will display a table with the colors on the first column and the classes on the second column. The software allows exporting this output to a webpage or an image. The default export directory is set to the TMP of your OS, but you can change it to anything you like!
 
-[[File:Pie legend.png|500px|thumb|center|Sample legend exported by the plugin;]]
+
 
 Please refer to [[QGIS_How-to#WMS_Mapping|this tutorial]] for an example of the usage of this plugin.
 
