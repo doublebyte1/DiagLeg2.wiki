@@ -27,20 +27,19 @@ There are two elements in the dialogue: one QTextDocumentWriter and QGraphicsSce
 The legend is written as an HTML based table, in both items; in the QTextDocumentWriter as text and in the QGraphicsScene as a QGraphicsTextItem(); Once we select the export format, we can choose to export the QTextDocumentWriter (for plain HTML) or the QGraphicsScene (for an image).
 
 # RoadMap
-*As commented in [[Pie_Chart_Legend#Implementation|Implementation]], it would be nice to read the style directly from the memory or from a database, but nevertheless there are no significant performance issues with the current implementation.
-*<del>Next step would be the output format of the legend. It would be more useful to have it as an image to stick into the map composer, but the current implementation using the QDocumentWriter class does not allow such behaviour.</del>. ''This is currently implemented using the QGraphicsScene class.''
-*<del>Move the legend into a tab on the main window, similarly to the [http://plugins.qgis.org/plugins/CSIWMSLegend/ CSI WMS Legend] plugin.
-*There is also some room for improvement in the UI. The output of the table could be customised (for instance "headers") and the form itself should allow details on different tasks ("generate the table", "export table").</del>
-*<del>Needless to say the output directories should be configurable (set by the user) and it would also be nice to give the option of reading the style directly from a named file.</del>
-*<del>The current paths may need to be "reviewed" to multi-plattform settings (right now the plugin was only tested in Linux!)</del>
-*Allow the users to customize a few settings on the look-and-feel of the legend (e.g.: headers, variable names, size of the squares, borders)
-*Create a circle on top of the legend, whose radius corresponds to the maximum value of the radius-defining variable.
-*Finally, it would be nice to extend the plugin functionality to the "Overlay" tab, that also allows to generate diagrams.
-*<del>Package everything to ship in the QGIS public repository (e.g. about, description, etc)</del>
-*Add documentation (HTML-based help)
-*(edit to add more suggestions here! <-----------)
+* As commented in [Implementation](https://github.com/doublebyte1/DiagLeg2/wiki#implementation), it would be nice to read the style directly from the memory or from a database, but nevertheless there are no significant performance issues with the current implementation.
+* There is also some room for improvement in the UI. The output of the table could be customised (for instance "headers") and the form itself should allow details on different tasks ("generate the table", "export table").
+* Allow the users to customize a few settings on the look-and-feel of the legend (e.g.: headers, variable names, size of the squares, borders)
+* Create a circle on top of the legend, whose radius corresponds to the maximum value of the radius-defining variable.
+* Finally, it would be nice to extend the plugin functionality to the "Overlay" tab, that also allows to generate diagrams.
+* Add documentation (HTML-based help)
+* (edit to add more suggestions here! <-----------)
 
 # Screenshots
+
+![Screenshot of the main form of the "Pie chart legend" plugin (vs 1.0);](https://raw.githubusercontent.com/doublebyte1/diagleg_images/master/500px-Plugin_screenshot.png)
+
+![Screenshot of the main form of the "Pie chart legend" plugin (vs 2.0);](https://raw.githubusercontent.com/doublebyte1/diagleg_images/master/800px-Diagleg_latest.png)
 
 [[File:Plugin screenshot.png|500px|thumb|center|Screenshot of the main form of the "Pie chart legend" plugin (vs 1.0);]]
 
